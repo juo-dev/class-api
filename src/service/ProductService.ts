@@ -5,11 +5,12 @@ import { ProductGql } from 'src/model/ProductGql'
 
 @Injectable()
 export class ProductService {
+
   findProductById(id: string): Product {
     const product = products.find(p => p.id === id)
 
     if (!product) {
-      throw new NotFoundException('Produto não encontrado')
+      throw new NotFoundException('Produto não encontrado, ainda')
     }
 
     return product
